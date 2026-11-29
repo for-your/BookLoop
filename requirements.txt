@@ -1,0 +1,11 @@
+# Python >= 3.10；本地 SQLite 模式的直接依赖。
+fastapi>=0.115,<1
+pydantic>=2,<3
+uvicorn
+python-dotenv
+SQLAlchemy>=2,<3
+cryptography
+bcrypt
+PyJWT
+python-multipart
+openpyxl
